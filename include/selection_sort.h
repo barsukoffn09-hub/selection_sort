@@ -13,7 +13,7 @@ inline constexpr std::size_t kMaxRecursionDepth = 50000;
 struct SortStats {
     long long comparisons;  ///< Число сравнений элементов.
     long long swaps;        ///< Число обменов элементов.
-    long long calls;  ///< Число рекурсивных вызовов (0 для наивного решения).
+    long long calls;        ///< Число рекурсивных вызовов (0 для наивного решения).
     std::size_t max_depth;  ///< Наибольшая глубина рекурсии (0 для наивного решения).
 };
 /**
